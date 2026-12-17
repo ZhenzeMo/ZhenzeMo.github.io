@@ -47,3 +47,6 @@ yarn-error.log*
 *.tmp
 *.temp
 
+# Personal documents. Local copies only; never publish.
+data/
+
